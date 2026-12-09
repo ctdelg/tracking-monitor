@@ -689,6 +689,52 @@
     "coverage": "tealium_only",
     "publish": false
    }
+  },
+  "2026-12-09": {
+   "_global": {
+    "status": "red",
+    "incidents": 0
+   },
+   "DE": {
+    "status": "yellow",
+    "red": 0,
+    "yellow": 1,
+    "site_down": 0,
+    "coverage": "tealium_only",
+    "publish": true
+   },
+   "AT": {
+    "status": "green",
+    "red": 0,
+    "yellow": 0,
+    "site_down": 0,
+    "coverage": "tealium_only",
+    "publish": false
+   },
+   "FR": {
+    "status": "red",
+    "red": 8,
+    "yellow": 5,
+    "site_down": 0,
+    "coverage": "partial",
+    "publish": true
+   },
+   "ES": {
+    "status": "yellow",
+    "red": 0,
+    "yellow": 1,
+    "site_down": 0,
+    "coverage": "tealium_only",
+    "publish": true
+   },
+   "PT": {
+    "status": "green",
+    "red": 0,
+    "yellow": 0,
+    "site_down": 0,
+    "coverage": "tealium_only",
+    "publish": false
+   }
   }
  }
 }

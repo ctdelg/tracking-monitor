@@ -170,8 +170,12 @@
  },
  "journeys": {},
  "conversion": {
-  "ecom_try": [],
-  "ecom_buy": [],
+  "ecom_try": [
+   "129"
+  ],
+  "ecom_buy": [
+   "129"
+  ],
   "gated_trial": [
    "129",
    "595",
@@ -1133,7 +1137,21 @@
    "of": 3
   }
  },
- "updated_at": "2026-12-08T05:25:01Z",
+ "updated_at": "2026-12-09T05:56:43Z",
  "confirmed_at": "2026-11-17T13:28:19Z",
- "confirmed_by": "as-is baseline (Paid Media decision, 2026-11-17)"
+ "confirmed_by": "as-is baseline (Paid Media decision, 2026-11-17)",
+ "conversion_fixed": {
+  "ecom_try": {
+   "day": "2026-12-09",
+   "gained": [
+    "129"
+   ]
+  },
+  "ecom_buy": {
+   "day": "2026-12-09",
+   "gained": [
+    "129"
+   ]
+  }
+ }
 }
